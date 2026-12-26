@@ -32,7 +32,7 @@ if (_isTraining) then {
         {
             params ["_bombObj","_pos","_type"];
             _pos vectorAdd [0,0,0.1];
-            _bomb = createVehicle [_type, _pos, [], 0, "CAN_COLLIDE"];
+            private _bomb = createVehicle [_type, _pos, [], 0, "CAN_COLLIDE"];
             [QGVAR(hideObject),[_bomb,true]] call CBA_fnc_globalEvent;
             _bomb setDamage 1;
             //triggerAmmo _bomb;

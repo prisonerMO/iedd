@@ -80,7 +80,7 @@ if (!isServer) exitWith {TRACE_1("ExitWith isServer:",isServer)};
         private _subObj6 = createSimpleObject ["IEDD_WireCorner"+(_wireSet #0#6), [0,0,0]];	// 6 (long)
         private _wires = [_subObj0, _subObj1, _subObj2, _subObj3, _subObj4, _subObj5, _subObj6];
 
-        _subObjPosAndDir = [
+        private _subObjPosAndDir = [
             [[0.108,0.04,-0.01],[[1,0,0],[0.2,1,-4.3]]],
             [[0.102,0.014,0.01],[[1,0,0],[0,1,-4.3]]],
             [[0.104,-0.003,0.01],[[1,0,0],[0,1,-4.3]]],
@@ -101,7 +101,7 @@ if (!isServer) exitWith {TRACE_1("ExitWith isServer:",isServer)};
         private _jipIdAction = [QGVAR(disarmAction), [_bombObj]] call CBA_fnc_globalEventJIP;
         [_jipIdAction, _bombObj] call CBA_fnc_removeGlobalEventJIP;
         private _text = LLSTRING(Name_Short);
-        _jipIdActions = [QGVAR(defuseAction), [_bombObj, _wireSet,_text]] call CBA_fnc_globalEventJIP;
+        private _jipIdActions = [QGVAR(defuseAction), [_bombObj, _wireSet,_text]] call CBA_fnc_globalEventJIP;
         [_jipIdAction, _bombObj] call CBA_fnc_removeGlobalEventJIP;
 
         private _getInManEhId = _unit getVariable [QGVAR(GetInManEhId), -1];

@@ -25,6 +25,6 @@ if (!isNull _vehicle) then {
 };
 private _attachedObjects = attachedObjects _entity;
 {
-    _object = _x;
+    private _object = _x;
     deleteVehicle _object;
 } forEach _attachedObjects;

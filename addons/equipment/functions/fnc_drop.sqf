@@ -24,7 +24,7 @@ TRACE_1("fnc_drop",_this);
 [{
     params ["_unit", "_item"];
     TRACE_2("Dropped:",_unit,_item);
-    _weaponHolder = createVehicle ["GroundWeaponHolder", [0,0,0], [], 0, "NONE"];
+    private _weaponHolder = createVehicle ["GroundWeaponHolder", [0,0,0], [], 0, "NONE"];
     _weaponHolder setPosASL getPosASL _unit;
     _weaponHolder addItemCargoGlobal [_item, 1];
 	_unit removeItem _item;

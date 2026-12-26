@@ -118,7 +118,7 @@ if (!isServer) exitWith {};
     private _subObj6 = createSimpleObject ["IEDD_WireC"+(_wireSet #0#6), [0,0,0]];      // 6 (long)
     private _wires = [_subObj0, _subObj1, _subObj2, _subObj3, _subObj4, _subObj5, _subObj6];
 
-    _subObjPosAndDir = [
+    private _subObjPosAndDir = [
 
         [[-0.08,-0.077,-0.049],[[0.018,-1,-0.01],[0.003,-0.01,1]]],
         [[-0.102,-0.083,-0.065],[[-0.061,0.024,0.998],[-0.446,-0.895,-0.006]]],

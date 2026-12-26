@@ -63,9 +63,9 @@ switch _mode do {
                 _blacklist = [_blacklist,","] call CBA_fnc_split;
                 private _blTotal = 0;
                 {
-                    _sizeOf = markerSize _x;
+                    private _sizeOf = markerSize _x;
                     _sizeOf params ["_c","_d"];
-                    _areaOf = if (markerShape _x == "ELLIPSE") then
+                    private _areaOf = if (markerShape _x == "ELLIPSE") then
                     {
                         pi * _c/2 * _d/2;
                     } else {
@@ -121,7 +121,7 @@ switch _mode do {
                     _road = [_bombPos, _range, _allRoads] call BIS_fnc_nearestRoad;
                     _allRoads pushBack _road;
                     _roadPos = getRoadInfo _road #6;
-                    _nearBombs = _roadPos nearEntities [_iedTypes, _distance*2];
+                    private _nearBombs = _roadPos nearEntities [_iedTypes, _distance*2];
                     if (_nearBombs isNotEqualTo []) then {
                         _road = [_roadPos, _distance, _allRoads] call BIS_fnc_nearestRoad;
                         _allRoads pushBack _road;
@@ -189,7 +189,7 @@ switch _mode do {
                     _road = [_bombPos, _range, _allRoads] call BIS_fnc_nearestRoad;
                     _allRoads pushBack _road;
                     _roadPos = getRoadInfo _road #6;
-                    _nearBombs = _roadPos nearEntities [_iedTypes, _distance*2];
+                    private _nearBombs = _roadPos nearEntities [_iedTypes, _distance*2];
                     if (_nearBombs isNotEqualTo []) then {
                         _road = [_roadPos, _distance*2, _allRoads] call BIS_fnc_nearestRoad;
                         _allRoads pushBack _road;
@@ -229,8 +229,8 @@ switch _mode do {
                 private _signPos = [0,0];
                 private _decal = objNull;
                 for "_i" from 1 to _extraCount do {
-                    _blaclistArea = _blacklist+["water"];
-                    _signPos = [[_area],_blaclistArea, { isOnRoad _this && {_signPositions findIf {_this distance _x < 15} == -1}}] call BIS_fnc_randomPos;
+                    private _blaclistArea = _blacklist+["water"];
+                    private _signPos = [[_area],_blaclistArea, { isOnRoad _this && {_signPositions findIf {_this distance _x < 15} == -1}}] call BIS_fnc_randomPos;
                     _signPositions pushBackUnique _signPos;
                     if (_signPos isEqualTo [0,0]) then {
                         continue;

@@ -46,7 +46,7 @@ private _count = count _data;
 
 if (_count > 4) then {
     //TO-DO DISPLAY ERROR
-    _display = ctrlParent _ctrl;
+    private _display = ctrlParent _ctrl;
     [
         LLSTRING(SaveError),
         "Delete / Modify",

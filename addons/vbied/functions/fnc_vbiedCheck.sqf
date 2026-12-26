@@ -55,7 +55,7 @@ if (GVAR(bombs) isNotEqualTo []) then {
             private _nearPlrs = _players select {(_object distance _x) < _distance && {!(_x in _veh)}};
             if (_nearPlrs isNotEqualTo []) then {
                 {
-                    _nearPlr = _x;
+                    private _nearPlr = _x;
                     if (speed _nearPlr > 8) then
                     {
                         TRACE_2("Vbied plr",_nearPlr,speed _nearPlr);

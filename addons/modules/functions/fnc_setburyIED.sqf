@@ -261,7 +261,7 @@ _display setVariable [QGVAR(unit), _unit];
         if (isNull _helper) exitWith {};
         if (_value < 1) exitWith {
             detach _unit;
-            _unit setPosWorld (_unit modelToWorld [0,0,0]);    
+            _unit setPosWorld (AGLToASL (_unit modelToWorld [0,0,0]));    
         };
         private _vectorUp = vectorUp _unit;
         private _vectorDir = vectorDir _unit;

@@ -48,7 +48,7 @@ if (GVAR(bombs) isNotEqualTo []) then {
             private _nearPlrs = _players select {;;(_object distance _x) < _distance};
             if (_nearPlrs isNotEqualTo []) then {
                 {
-                    _nearPlr = _x;
+                    private _nearPlr = _x;
                     if (speed _nearPlr > 8) then
                     {
                         [QGVAR(explosion), [_object]] call CBA_fnc_serverEvent;

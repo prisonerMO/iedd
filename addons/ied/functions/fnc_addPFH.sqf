@@ -26,7 +26,7 @@ if (isNil "_expDist") then {
     _unit setVariable [QGVAR(expDist), _expDist,true];
 };
 private _target = _unit getVariable [QGVAR(target),objNull];
-_actPfhID = [{
+private _actPfhID = [{
     params ["_args","_pfhID"];
     _args params ["_unit","_target","_expDist"];
     if (!alive _unit) exitWith {

@@ -27,7 +27,7 @@ for "_i" from 0 to _count do {
     };
     _colors pushBack _color;
 };
-_order = [];
+private _order = [];
 _order resize _count+1;
-_final = _order apply {0};
+private _final = _order apply {0};
 [_colors,_final];

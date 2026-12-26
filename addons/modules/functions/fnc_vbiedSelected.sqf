@@ -18,7 +18,6 @@
 
 params ["_control","_value"];
 TRACE_1("fnc_vbiedSelected",_this);
-private _display = ctrlParent _control;
 lbClear	_control;
 private _model = EGVAR(vbied,preDefined) get "model";
 private _index = _model select 0;
