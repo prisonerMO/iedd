@@ -16,10 +16,9 @@
 #include "\x\iedd\addons\main\script_macros.hpp"
 #include "\x\iedd\addons\ied\script_macros_config.hpp"
 
-#define DEFUSE_IDD_DISPLAY  95500
-#define DEFUSE_DISTANCE     4
-// Wires in the defuse display, in GUI_GRID_CENTER units
-#define DEFUSE_WIRES_X      8.5
-#define DEFUSE_WIRES_Y      5.5
-#define DEFUSE_WIRES_W      23
-#define DEFUSE_WIRES_H      14
+#define DEFUSE_IDD_DISPLAY      95500
+#define DEFUSE_IDC_NAME         95501
+#define DEFUSE_DISTANCE         4
+#define DEFUSE_CURSOR_DISTANCE  0.05
+#define DEFUSE_WIRE_RADIUS      0.012
+#define DEFUSE_DOTS             17

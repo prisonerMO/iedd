@@ -47,6 +47,7 @@ class GVAR(CanisterFuel):GVAR(CanisterFuel_Fake) {
         };
     };
     iedd_ied_default = QGVAR(CanisterFuel_Fake);
+    iedd_ied_defuseView[] = {180,45,0.4};
     class Attributes { 
         IED_DEFAULT_CATEGORY(IED_COLOR_CLASS);
         IED_TIMER_CATEGORY;

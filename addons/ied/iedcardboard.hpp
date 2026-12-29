@@ -46,6 +46,7 @@ class GVAR(Cardboard): GVAR(Cardboard_Fake) {
         };
     };
     iedd_ied_default = QGVAR(Cardboard_Fake);
+    iedd_ied_defuseView[] = {270,60,0.4};
     class Attributes {
         IED_DEFAULT_CATEGORY(EMPTY_CLASS);
         IED_TIMER_CATEGORY;

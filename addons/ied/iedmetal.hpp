@@ -51,6 +51,7 @@ class GVAR(Metal):GVAR(Metal_Fake) {
         };
     };
     iedd_ied_default = QGVAR(Metal_Fake);
+    iedd_ied_defuseView[] = {70,60,0.45};
     class Attributes {
         IED_DEFAULT_CATEGORY(EMPTY_CLASS);
         IED_TIMER_CATEGORY;

@@ -30,13 +30,11 @@ if (!hasInterface) exitWith {};
     {
         private _color = _wireSet #0 #_forEachIndex;
         private _order = _wireSet #1 #_forEachIndex;
-        private _isExtra = _forEachIndex > 4;
         private _wireColor = localize format ["$STR_iedd_ied_Name_%1",_color];
-        if (_isExtra) then {
+        if (_forEachIndex > 4) then {
             _wireColor = format ["%1 %2",_text,_wireColor];
         };
-        _defuseWires pushBack [_x, _order, _color, format ["%1 %2",LLSTRING(Name_Cut),toLower _wireColor], _isExtra];
+        _defuseWires pushBack [_x, _order, format ["%1 %2",LLSTRING(Name_Cut),toLower _wireColor]];
     } forEach _wires;
-    // Shuffled so that the place in the display does not give the order away
-    _bombObj setVariable [QGVAR(defuseWires), _defuseWires call BIS_fnc_arrayShuffle];
+    _bombObj setVariable [QGVAR(defuseWires), _defuseWires];
 }, _this] call CBA_fnc_execNextFrame;

@@ -44,6 +44,7 @@ class GVAR(Cinder):GVAR(Cinder_Fake) {
         };
     };
     iedd_ied_default = QGVAR(Cinder_Fake);
+    iedd_ied_defuseView[] = {45,75,0.4};
     class Attributes {
         IED_DEFAULT_CATEGORY(EMPTY_CLASS);
         IED_TIMER_CATEGORY;

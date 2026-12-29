@@ -44,6 +44,7 @@ class GVAR(CanisterPlastic):GVAR(CanisterPlastic_Fake) {
         };
     };
     iedd_ied_default = QGVAR(CanisterPlastic_Fake);
+    iedd_ied_defuseView[] = {45,30,0.35};
     class Attributes {
         IED_DEFAULT_CATEGORY(EMPTY_CLASS);
         IED_TIMER_CATEGORY;

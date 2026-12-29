@@ -167,3 +167,5 @@ if (!hasInterface) exitWith {};
 }] call CBA_fnc_addEventHandler;
 
 GVAR(fail) = false;
+GVAR(defuseCamera) = objNull;
+GVAR(defuseCutting) = false;
