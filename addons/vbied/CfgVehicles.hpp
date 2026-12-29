@@ -55,7 +55,7 @@ class CfgVehicles {
                     exceptions[] = {"isNotSwimming"};
                     displayName = ECSTRING(ied,Disarm_DisplayName);
                     condition = QUOTE(_target getVariable [ARR_2(QQEGVAR(ied,bomb),false)] && {[_player] call EFUNC(ied,canDisarm)});
-                    statement = "";
+                    statement = QUOTE([ARR_2(_player,_target)] call EFUNC(ied,openDefuse));
                 };
             };
         };

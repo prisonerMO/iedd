@@ -42,7 +42,7 @@ class GVAR(Barrel):GVAR(Barrel_Fake) {
                 exceptions[] = {"isNotSwimming"};
                 displayName = CSTRING(Disarm_DisplayName);
                 condition = QUOTE(_target getVariable [ARR_2(QQEGVAR(ied,bomb),false)] && {[_player] call FUNC(canDisarm)});
-                statement = "";
+                statement = QUOTE([ARR_2(_player,_target)] call FUNC(openDefuse));
             };
         };
     };
