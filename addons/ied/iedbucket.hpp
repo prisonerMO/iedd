@@ -44,13 +44,14 @@ class GVAR(Bucket):GVAR(Bucket_Fake) {
     scope = 2;
     scopeCurator = 2;
     iedd_ied_default = QGVAR(Bucket_Fake);
+    iedd_ied_defuseView[] = {180,72,0.32};
     class ACE_Actions:ACE_Actions {
         class ACE_MainActions:ACE_MainActions {
             class IEDD_DisarmMenu {
                 exceptions[] = {"isNotSwimming"};
                 displayName = CSTRING(Disarm_DisplayName);
                 condition = QUOTE(_target getVariable [ARR_2(QQEGVAR(ied,bomb),false)] && {[_player] call FUNC(canDisarm) && {_target animationPhase 'bucketlid_hide' == 1}});
-                statement = "";
+                statement = QUOTE([ARR_2(_player,_target)] call FUNC(openDefuse));
             };
         };
     };

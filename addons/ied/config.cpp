@@ -52,6 +52,7 @@ class CfgPatches {
 #include "CfgEventHandlers.hpp"
 #include "CfgEden.hpp"
 #include "CfgVehicles.hpp"
+#include "DefuseDisplay.hpp"
 #include "CfgMagazines.hpp"
 #include "CfgAmmo.hpp"
 #include "CfgSounds.hpp"

@@ -66,6 +66,10 @@
                 <Original>Open lid</Original>
                 <English>Open lid</English>
             </Key>
+            <Key ID="STR_iedd_ied_Defuse_Hint">
+                <Original>Left button: cut the wire    Right button: turn    Wheel: zoom    Esc: leave</Original>
+                <English>Left button: cut the wire    Right button: turn    Wheel: zoom    Esc: leave</English>
+            </Key>
             <Key ID="STR_iedd_ied_Detach_DisplayName">
                 <Original>Detach bombs</Original>
                 <English>Detach bombs</English>
@@ -269,6 +273,14 @@
             <Key ID="STR_iedd_ied_DefaultVariation_Description">
                 <Original>Set IED variation (if not defined somewhere else).</Original>
                 <English>Set IED variation (if not defined somewhere else).</English>
+            </Key>
+            <Key ID="STR_iedd_ied_DefuseGUI">
+                <Original>Defuse with GUI</Original>
+                <English>Defuse with GUI</English>
+            </Key>
+            <Key ID="STR_iedd_ied_DefuseGUI_Description">
+                <Original>Disarm opens a close-up view of the IED where the wires are cut by clicking on them. If turned off, the wires are cut with ACE interactions.</Original>
+                <English>Disarm opens a close-up view of the IED where the wires are cut by clicking on them. If turned off, the wires are cut with ACE interactions.</English>
             </Key>
             <Key ID="STR_iedd_ied_Depth_DisplayName">
                 <Original>Depth</Original>

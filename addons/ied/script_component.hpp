@@ -15,3 +15,10 @@
 
 #include "\x\iedd\addons\main\script_macros.hpp"
 #include "\x\iedd\addons\ied\script_macros_config.hpp"
+
+#define DEFUSE_IDD_DISPLAY      95500
+#define DEFUSE_IDC_NAME         95501
+#define DEFUSE_DISTANCE         4
+#define DEFUSE_CURSOR_DISTANCE  0.05
+#define DEFUSE_WIRE_RADIUS      0.012
+#define DEFUSE_DOTS             17

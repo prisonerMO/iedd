@@ -42,7 +42,7 @@ class GVAR(Barrel):GVAR(Barrel_Fake) {
                 exceptions[] = {"isNotSwimming"};
                 displayName = CSTRING(Disarm_DisplayName);
                 condition = QUOTE(_target getVariable [ARR_2(QQEGVAR(ied,bomb),false)] && {[_player] call FUNC(canDisarm)});
-                statement = "";
+                statement = QUOTE([ARR_2(_player,_target)] call FUNC(openDefuse));
             };
         };
     };
@@ -57,6 +57,7 @@ class GVAR(Barrel):GVAR(Barrel_Fake) {
     ace_cargo_noRename = 1;
     ace_cargo_blockUnloadCarry = 0;
     iedd_ied_default = QGVAR(Barrel_Fake);
+    iedd_ied_defuseView[] = {315,60,0.35};
     class Attributes {
         IED_DEFAULT_CATEGORY(EMPTY_CLASS);
         IED_TIMER_CATEGORY;

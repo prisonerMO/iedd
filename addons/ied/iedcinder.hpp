@@ -39,11 +39,12 @@ class GVAR(Cinder):GVAR(Cinder_Fake) {
                 exceptions[] = {"isNotSwimming"};
                 displayName = CSTRING(Disarm_DisplayName);
                 condition = QUOTE(_target getVariable [ARR_2(QQEGVAR(ied,bomb),false)] && {[_player] call FUNC(canDisarm)});
-                statement = "";
+                statement = QUOTE([ARR_2(_player,_target)] call FUNC(openDefuse));
             };
         };
     };
     iedd_ied_default = QGVAR(Cinder_Fake);
+    iedd_ied_defuseView[] = {45,75,0.4};
     class Attributes {
         IED_DEFAULT_CATEGORY(EMPTY_CLASS);
         IED_TIMER_CATEGORY;

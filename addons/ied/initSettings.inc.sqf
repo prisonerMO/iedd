@@ -11,6 +11,15 @@
 ] call CBA_fnc_addSetting;
 
 [
+    QGVAR(defuseGUI),
+    "CHECKBOX",
+    [LSTRING(DefuseGUI), LSTRING(DefuseGUI_Description)],
+    [localize "STR_iedd_main_Category_Main","IEDs"],
+    true,
+    0 // Client setting, the server or mission can overwrite it
+] call CBA_fnc_addSetting;
+
+[
     QGVAR(wireCutTimeEOD),
     "TIME",
     [LSTRING(WireCutTimeEOD), LSTRING(WireCutTimeEOD_Description)],

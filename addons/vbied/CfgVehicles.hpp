@@ -38,6 +38,7 @@ class CfgVehicles {
 		editorSubcategory = "IEDD_ITEMS";
 		vehicleClass = "IEDD_ITEMS";*/
 		displayName=CSTRING(Box_DisplayName);
+        EGVAR(ied,defuseView)[] = {0,10,0.4};
         //simulation = "thingX";
         //destrType = "DestructNo";
 		//picture="\A3\Weapons_F_Enoch\Items\data\ui\gear_ChemicalDetector_01_CA.paa";
@@ -55,7 +56,7 @@ class CfgVehicles {
                     exceptions[] = {"isNotSwimming"};
                     displayName = ECSTRING(ied,Disarm_DisplayName);
                     condition = QUOTE(_target getVariable [ARR_2(QQEGVAR(ied,bomb),false)] && {[_player] call EFUNC(ied,canDisarm)});
-                    statement = "";
+                    statement = QUOTE([ARR_2(_player,_target)] call EFUNC(ied,openDefuse));
                 };
             };
         };
