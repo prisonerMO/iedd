@@ -274,6 +274,14 @@
                 <Original>Set IED variation (if not defined somewhere else).</Original>
                 <English>Set IED variation (if not defined somewhere else).</English>
             </Key>
+            <Key ID="STR_iedd_ied_DefuseGUI">
+                <Original>Defuse with GUI</Original>
+                <English>Defuse with GUI</English>
+            </Key>
+            <Key ID="STR_iedd_ied_DefuseGUI_Description">
+                <Original>Disarm opens a close-up view of the IED where the wires are cut by clicking on them. If turned off, the wires are cut with ACE interactions.</Original>
+                <English>Disarm opens a close-up view of the IED where the wires are cut by clicking on them. If turned off, the wires are cut with ACE interactions.</English>
+            </Key>
             <Key ID="STR_iedd_ied_Depth_DisplayName">
                 <Original>Depth</Original>
                 <English>Depth</English>

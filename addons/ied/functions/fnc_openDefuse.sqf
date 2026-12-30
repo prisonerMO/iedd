@@ -19,6 +19,7 @@
 params ["_player","_bombObj"];
 TRACE_1("fnc_openDefuse",_this);
 
+if (!GVAR(defuseGUI)) exitWith {};
 if (dialog || {_player != ACE_player || {!([_player,_bombObj] call FUNC(canDefuse))}}) exitWith {};
 if (_bombObj getVariable [QGVAR(defuseWires),[]] isEqualTo []) exitWith {TRACE_1("No wires saved on object.",_bombObj);};
 if (isNil {_bombObj getVariable QGVAR(defuseCenter)}) then {
