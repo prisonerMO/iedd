@@ -41,7 +41,7 @@ private _editCtrl = _editGrp controlsGroupCtrl 100;
 
 private _current = GVAR(preDefined) get "model";
 private _model = _current select 1;
-private _data = GVAR(userDefined) getOrDefault [_model,[]];
+private _data = GVAR(userDefined) getOrDefault [_model,createHashMap];
 private _count = count _data;
 
 if (_count > 4) then {
@@ -61,9 +61,11 @@ if (_count > 4) then {
     } else {
         ctrlText _editCtrl
     };
+    _text = [_text, values _data apply {_x get "text"}] call FUNC(uniqueName);
     private _setCur = lbSize _ctrlCombo;
     _ctrlCombo lbAdd _text;
     _ctrlCombo lbSetTooltip [_setCur,LLSTRING(User_Defined_Tooltip)];
+    _ctrlCombo lbSetData [_setCur, CUSTOM_PREFIX + _text];
     _ctrlCombo lbSetValue [_setCur, _count];
     [_model, _count, _pos, _dir, _up, _text] call FUNC(userDefined);
     _ctrlCombo lbSetCurSel _setCur;

@@ -55,10 +55,7 @@ if (_index > -1) exitWith {
     _display closeDisplay 2;
 };
 
-private _model = getModelInfo _vehicle select 0;
-private _index = VBIED_MODELS findIf {_model in _x};
-private _type = typeOf _vehicle;
-EGVAR(vbied,preDefined) set ["model",[_index,_model,_type]]; //Set model
+EGVAR(vbied,preDefined) set ["model",[_vehicle] call EFUNC(vbied,modelDefault)]; //Set model
 
 /*TODO - Check if vehicle have not predefined positions - Fix remove ExecNextFrame*/
 private _data = [_display] call FUNC(setData);

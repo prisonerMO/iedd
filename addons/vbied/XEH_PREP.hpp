@@ -15,6 +15,7 @@ PREP(prepData);
 PREP(save_onButtonClick);
 PREP(setVbied);
 PREP(speed_onLoad);
+PREP(uniqueName);
 PREP(userDefined);
 PREP(vbiedCheck);
 

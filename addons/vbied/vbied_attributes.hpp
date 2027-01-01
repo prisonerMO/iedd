@@ -117,8 +117,9 @@ class iedd_vbied_attributes {
             tooltip = CSTRING(Position_Tooltip);
             property = QGVAR(position);
 			expression = "_this setVariable ['%s',_value];";
-            defaultValue = "[0,1] select ((_this call iedd_vbied_fnc_modelDefault) select 0 > -1)";
-            typeName = "NUMBER";
+            // Number on purpose: Eden only saves values that differ from the default, so the saved name is always stored
+            defaultValue = "[0,1] select (((_this call iedd_vbied_fnc_modelDefault) select 0) in iedd_vbied_preDefined)";
+            typeName = "STRING";
             condition = "objectVehicle";
             unique = 0;
         };

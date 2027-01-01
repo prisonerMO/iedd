@@ -19,6 +19,11 @@
 params ["_ctrlCombo", "_lbCurSel"];
 TRACE_1("fnc_pos_onLBSelChanged",_this);
 
+private _name = _ctrlCombo lbData _lbCurSel;
+private _loc = _ctrlCombo lbValue _lbCurSel;
+// Nothing selected or the saved position doesn't exist here: keep the coordinates
+if (_lbCurSel < 0 || {_loc < 0}) exitWith {};
+
 private _ctrlGrp = ctrlParentControlsGroup ctrlParentControlsGroup _ctrlCombo;
 private _all = allControls _ctrlGrp;
 private _ctrls = _all select {ctrlClassName _x == "iedd_vbied_UserDefined"};
@@ -37,15 +42,11 @@ if (_lbCurSel == 0) exitWith {
     } forEach _ctrls;
 };
 _ctrls params ["_one","_two","_three"];
-private _loc = _lbCurSel-1;
 private _model = GVAR(preDefined) get "model";
-private _index = _model select 0;
-private _data = GVAR(preDefined) getOrDefault [_index,[]];
-private _count = count _data;
-if (_lbCurSel > _count) then {
-    private _userModel = _model select 1;
-    _data = GVAR(userDefined) get _userModel;
-    _loc = _loc - _count;
+private _data = if (CUSTOM_PREFIX in _name) then {
+    GVAR(userDefined) get (_model select 1)
+} else {
+    GVAR(preDefined) get (_model select 0)
 };
 private _s = _data get _loc;
 {

@@ -7,7 +7,7 @@
  * 0: Control <CONTROL>
  *
  * Return Value:
- * Set current selection of the control.
+ * Name of the selected position, empty for a new custom position <STRING>
  *
  * Example:
  * [_control] call iedd_vbied_fnc_pos_onAttributeSave;
@@ -19,5 +19,5 @@ params ["_control"];
 TRACE_1("fnc_pos_onAttributeSave",_this);
 
 private _ctrlCombo = _control controlsGroupCtrl 100;
-lbCurSel _ctrlCombo
+_ctrlCombo lbData (lbCurSel _ctrlCombo)
 

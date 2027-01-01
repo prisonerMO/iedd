@@ -98,6 +98,14 @@
                 <Original>If you want to make your own position for VBIED, choose this.</Original>
                 <English>If you want to make your own position for VBIED, choose this.</English>
             </Key>
+            <Key ID="STR_iedd_vbied_PosNotFound">
+                <Original>%1 (not found)</Original>
+                <English>%1 (not found)</English>
+            </Key>
+            <Key ID="STR_iedd_vbied_PosNotFound_Tooltip">
+                <Original>This position doesn't exist here. The saved coordinates are kept.</Original>
+                <English>This position doesn't exist here. The saved coordinates are kept.</English>
+            </Key>
             <Key ID="STR_iedd_vbied_Position_DisplayName">
                 <Original>Position of VBIED</Original>
                 <English>Position of VBIED</English>

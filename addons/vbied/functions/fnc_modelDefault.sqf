@@ -8,7 +8,7 @@
  *
  * Return Value:
  * Array of returns <ARRAY>
- * 0: Index <NUMBER>
+ * 0: Key in the preDefined hashmap <STRING>
  * 1: Type of model <STRING>
  * 2: Name of model <STRING>
  *
@@ -22,6 +22,5 @@ params ["_vehicle"];
 TRACE_1("fnc_modelDefault",_this);
 
 private _model = getModelInfo _vehicle select 0;
-private _index = VBIED_MODELS findIf {_model in _x};
 private _type = typeOf _vehicle;
-[_index,_model,_type]
+[toLowerANSI _model,_model,_type]
