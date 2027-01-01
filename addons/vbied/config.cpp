@@ -22,3 +22,4 @@ class CfgPatches {
 #include "CfgEventHandlers.hpp"
 #include "CfgVehicles.hpp"
 #include "CfgEden.hpp"
+#include "vbied_positions.hpp"

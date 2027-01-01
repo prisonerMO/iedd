@@ -27,14 +27,11 @@ private _current = GVAR(preDefined) get "model";
 private _model = _current select 1;
 private _data = GVAR(userDefined) getOrDefault [_model,[]];
 private _count = count _data;
-private _lbSize = lbSize _ctrlCombo;
-private _preCount =  _lbSize - _count;
 private _curSel = lbCurSel _ctrlCombo;
 private _userCount = _count - 1;
-private _preDef = _preCount - 1;
+private _userVal = _ctrlCombo lbValue _curSel; // value 0-4, -1 if the saved position does not exist here
 // TO-DO -> private _result = ["Are you sure?", "Confirm", true, true, ctrlParent _ctrl,true] call BIS_fnc_guiMessage;
-if (_curSel > _preDef) then {
-    private _userVal = _ctrlCombo lbValue _curSel; // value 0-4
+if (_userVal >= 0 && {CUSTOM_PREFIX in (_ctrlCombo lbData _curSel)}) then {
     private _userData = _data get _userVal;
     if (_userVal < _userCount) then { // if data between 0-4 (not last)
         for "_n" from _userVal+1 to _userCount do {

@@ -15,7 +15,8 @@
 
 #include "\x\iedd\addons\main\script_macros.hpp"
 
-#include "predefined.hpp"
+// Marks custom positions in the saved position attribute, ":" can't be part of a config class or property name
+#define CUSTOM_PREFIX "custom:"
 
 #define VBIED_VARS [\
     [["Red","Green","Yellow","Black","Blue","Black","Red"],    [5,3,1,2,4,0,6]],\

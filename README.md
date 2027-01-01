@@ -116,6 +116,25 @@ IEDD Notebook requires
 - You can use this mod [published version][mod-iedd-url-ws] simply by subscribing it from Steam Workshop and activating it in Arma3 Launcher.
 - If you want to compile your own version you can clone this source and use [HEMTT][hemtt-releases-link] to compile it.
 
+### Adding VBIED positions for other vehicles
+
+Predefined positions are read from the config class `iedd_vbied_positions`, so a compatibility mod only needs a config with `"iedd_vbied"` in its `requiredAddons[]`.
+Name the class after the vehicle's model file, without `.p3d` (`getModelInfo _vehicle select 0`):
+
+```cpp
+class iedd_vbied_positions {
+    class my_truck_f {
+        // {display name, {position}, {vectorDir}, {vectorUp}}
+        front[] = {"Front", {0, 1.5, -1.1}, {0, -1, 0}, {0, 0, 1}};
+        rearLeft[] = {"Rear left", {-0.4, -2.7, -0.9}, {1, 0, 0}, {0, 1, 0}};
+    };
+    class my_truck_covered_f: my_truck_f {}; // same positions for a second model
+};
+```
+
+Position, direction and up are the values shown in the vehicle's VBIED attributes in Eden.
+Missions save the name of the position (`rearLeft`), so positions can be added or reordered later, but should not be renamed.
+
 ## Contributing
 
 You can help out with the ongoing development by looking for potential bugs in our code base, or by contributing new features.
